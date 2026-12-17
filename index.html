@@ -1,18 +1,58 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gautam Aravindan</title>
-  <style>
-    :root { color-scheme: light dark; font-family: Georgia, serif; }
-    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; color: #20201e; background: #f7f6f2; }
-    main { padding: 2rem 1.25rem; text-align: center; }
-    h1 { margin: 0; font-size: clamp(2rem, 7vw, 5rem); line-height: 1.1; font-weight: 500; }
-    @media (prefers-color-scheme: dark) { body { color: #f4f2ec; background: #181816; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1015">
+<meta name="description" content="Gautam Aravindan's engineering portfolio: silicon, embedded systems, industry projects, and teaching at Purdue.">
+<title>Gautam Aravindan — Engineering Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="projects.js"></script>
+<script defer src="portfolio.js"></script>
 </head>
 <body>
-  <main><h1>Gautam Aravindan</h1></main>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="top shell">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>GA<span class="slash">/</span>ENGINEERING</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a class="out" href="https://github.com/garavind0712">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="top">
+<section class="hero shell" aria-labelledby="name">
+  <div class="hero-copy">
+    <p class="kicker"><span class="led"></span> COMPUTE / CIRCUITS / CONTROLS</p>
+    <h1 id="name">Gautam<br><em>Aravindan</em><span>.</span></h1>
+    <p class="intro">Computer Engineering at Purdue. I design, program, and test hardware, from mixed-signal circuits and FPGA logic to microcontrollers and bench prototypes.</p>
+    <div class="hero-actions"><a class="primary" href="#work">Explore the projects <span aria-hidden="true">↘</span></a><a class="secondary" href="https://www.linkedin.com/in/gautamaravindan/">LinkedIn <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="instrument" aria-hidden="true">
+    <div class="instrument-bar"><span>FIG. 01</span><span>SIGNAL PATH</span><span class="scope-led"></span></div>
+    <svg class="hero-svg" viewBox="0 0 440 300" fill="none">
+      <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#33404a"/></pattern><linearGradient id="trace" x1="0" x2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#6798ff"/><stop offset="1" stop-color="#c5fb72"/></linearGradient></defs>
+      <rect width="440" height="300" fill="url(#dots)"/>
+      <g stroke="#283843" stroke-width="1.5"><path d="M0 80h63l44 44h56M0 226h68l34-34h66m110-75h53l40-40h69m-163 108h51l46 46h66M220 0v69m0 161v70"/><path d="M-10 136h88l32 31h54m112-24h57l32 33h75"/></g>
+      <g stroke="url(#trace)" stroke-width="2"><path d="M0 155h28l27-47h32l24 47h50m116 0h52l18-31h27l19 31h47"/><path d="M143 231h42l35-28m0-2v-49h57m-57-1v-49m0-3l-30-24h-48"/></g>
+      <rect x="158" y="86" width="126" height="129" rx="18" fill="#10181e" stroke="#689078" stroke-width="1.5"/>
+      <rect x="173" y="101" width="96" height="99" rx="11" fill="#19272a" stroke="#3d564b"/>
+      <path d="M184 154h12v-28h12v45h12v-29h12v9h12v-19h12" stroke="#c5fb72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#c5fb72"><circle cx="28" cy="155" r="3"/><circle cx="393" cy="155" r="3"/><circle cx="144" cy="75" r="3"/><circle cx="143" cy="231" r="3"/></g>
+      <g stroke="#66827a" stroke-width="2"><path d="M181 81V69m16 12V69m16 12V69m16 12V69m16 12V69m16 12V69M181 220v12m16-12v12m16-12v12m16-12v12m16-12v12m16-12v12"/></g>
+    </svg>
+    <div class="instrument-footer"><span>INPUT</span><i></i><span>PROCESS</span><i></i><span>OUTPUT</span></div>
+  </div>
+</section>
+<div class="strata"><div class="shell strata-inner"><span><b>01</b> SILICON &amp; FPGA</span><span><b>02</b> EMBEDDED SYSTEMS</span><span><b>03</b> INDUSTRY &amp; TEACHING</span></div></div>
+<section class="work shell" id="work" aria-labelledby="projects-title">
+  <div class="section-head"><div><p class="kicker"><span class="led"></span> PROJECT INDEX</p><h2 id="projects-title">On the bench.</h2></div><p>Browse by discipline or open a card to see the problem, my contribution, and what the work showed.</p></div>
+  <div class="tools"><div id="filters" class="filters" role="group" aria-label="Filter projects"></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search projects" aria-label="Search projects"></label></div>
+  <p id="count" class="counter" aria-live="polite"></p>
+  <div id="cards" class="cards"></div>
+  <noscript><p>This project gallery needs JavaScript to open case studies. You can also browse my <a href="https://github.com/garavind0712">public repositories</a>.</p></noscript>
+</section>
+<section class="about shell" id="about" aria-labelledby="about-title">
+  <div class="about-panel"><div><p class="kicker"><span class="led"></span> ABOUT</p><h2 id="about-title">Hi, I’m Gautam.</h2></div><div><p>I’m a Computer Engineering student at Purdue. I enjoy the handoffs between circuits, digital logic, and firmware: getting a design out of a simulator, onto a board, and through a test that can prove whether it works.</p><p>My work spans mixed-signal design, SystemVerilog verification, embedded firmware, hardware internships, and teaching.</p></div></div>
+</section>
+</main>
+<footer class="shell footer"><span>GAUTAM ARAVINDAN <span class="sep">/</span> ENGINEERING PORTFOLIO</span><div><a href="https://github.com/garavind0712">GitHub ↗</a><a href="https://www.linkedin.com/in/gautamaravindan/">LinkedIn ↗</a><a href="#top">Top ↑</a></div></footer>
+<dialog id="detail" aria-labelledby="detail-title"><div class="modal-bar"><span id="detail-index"></span><button aria-label="Close case study" id="close-detail" type="button">Close <span aria-hidden="true">×</span></button></div><div id="modal-body"></div></dialog>
 </body>
 </html>
